@@ -1,0 +1,29 @@
+[project]
+name = "veristack-synthetic-test-documents-api-python"
+version = "1.0.0"
+description = "Synthetic test document API examples: generate fictional, watermarked test IDs for KYC QA with the Veristack API"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Veristack" }]
+requires-python = ">=3.9"
+dependencies = ["requests>=2.28"]
+keywords = ["synthetic-data", "test-data", "synthetic-documents", "kyc-testing", "qa", "identity-verification", "veristack", "python", "api-client"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://veristack.id/apis/synthetic-document-generation"
+Documentation = "https://veristack.id/docs"
+Repository = "https://github.com/veristack-ai/synthetic-test-documents-api-python"
+Issues = "https://github.com/veristack-ai/synthetic-test-documents-api-python/issues"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["veristack"]
